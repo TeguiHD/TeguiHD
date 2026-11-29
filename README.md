@@ -7,6 +7,7 @@ The map is Chile drawn with its 342 mainland municipalities, each one placed in 
 What I've shipped:
 
 - [nicoholas.dev](https://nicoholas.dev), my site, with 33 tools that run in the browser and need no account: Chilean payroll and tax calculators, RUT validation, JSON, JWT, image tools. Source in [Portafolio](https://github.com/TeguiHD/Portafolio), with 864 Playwright tests.
+- [chile-calc](https://github.com/TeguiHD/chile-calc), the payroll and tax math behind those tools as a typed, zero-dependency npm package: RUT, net salary, income tax, honorarios and IVA.
 - The [Chilean Web Index](https://nicoholas.dev/indice-web-chilena): speed, accessibility, security, email and AI readiness of 809 public institutions, with open data.
 - [GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional), multi-tenant school management with attendance and reports for Chile's Ministry of Education.
 
