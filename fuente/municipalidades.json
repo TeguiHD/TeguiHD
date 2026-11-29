@@ -1,0 +1,2066 @@
+[
+{
+"comuna": "General Lagos",
+"lon": -69.5,
+"lat": -17.5667,
+"nota": 65
+},
+{
+"comuna": "Putre",
+"lon": -69.3116,
+"lat": -18.4287,
+"nota": 63
+},
+{
+"comuna": "Arica",
+"lon": -69.9746,
+"lat": -18.5377,
+"nota": 71
+},
+{
+"comuna": "Camarones",
+"lon": -69.8667,
+"lat": -19.0167,
+"nota": 79
+},
+{
+"comuna": "Colchane",
+"lon": -68.6396,
+"lat": -19.2754,
+"nota": 57
+},
+{
+"comuna": "Huara",
+"lon": -69.7667,
+"lat": -19.9667,
+"nota": 72
+},
+{
+"comuna": "Alto Hospicio",
+"lon": -70.1167,
+"lat": -20.25,
+"nota": 63
+},
+{
+"comuna": "Pica",
+"lon": -69.3333,
+"lat": -20.5,
+"nota": 79
+},
+{
+"comuna": "Pozo Almonte",
+"lon": -69.5045,
+"lat": -20.7702,
+"nota": 72
+},
+{
+"comuna": "Iquique",
+"lon": -70.0412,
+"lat": -20.9409,
+"nota": 69
+},
+{
+"comuna": "Ollagüe",
+"lon": -68.2536,
+"lat": -21.2236,
+"nota": null
+},
+{
+"comuna": "Tocopilla",
+"lon": -70.0146,
+"lat": -22.002,
+"nota": 81
+},
+{
+"comuna": "Calama",
+"lon": -68.6295,
+"lat": -22.1639,
+"nota": 65
+},
+{
+"comuna": "María Elena",
+"lon": -69.6667,
+"lat": -22.35,
+"nota": 71
+},
+{
+"comuna": "Sierra Gorda",
+"lon": -69.3167,
+"lat": -22.8833,
+"nota": 69
+},
+{
+"comuna": "San Pedro de Atacama",
+"lon": -68.2,
+"lat": -22.9167,
+"nota": 49
+},
+{
+"comuna": "Mejillones",
+"lon": -70.45,
+"lat": -23.1,
+"nota": 73
+},
+{
+"comuna": "Antofagasta",
+"lon": -69.4097,
+"lat": -24.2739,
+"nota": 65
+},
+{
+"comuna": "Taltal",
+"lon": -70.4667,
+"lat": -25.4333,
+"nota": 66
+},
+{
+"comuna": "Diego de Almagro",
+"lon": -70.05,
+"lat": -26.3667,
+"nota": 70
+},
+{
+"comuna": "Chañaral",
+"lon": -70.3383,
+"lat": -26.3737,
+"nota": 59
+},
+{
+"comuna": "Caldera",
+"lon": -70.8167,
+"lat": -27.0667,
+"nota": 61
+},
+{
+"comuna": "Isla de Pascua",
+"lon": -109.375,
+"lat": -27.0833,
+"nota": 54
+},
+{
+"comuna": "Copiapó",
+"lon": -69.8277,
+"lat": -27.3202,
+"nota": 61
+},
+{
+"comuna": "Tierra Amarilla",
+"lon": -70.2667,
+"lat": -27.4667,
+"nota": 57
+},
+{
+"comuna": "Huasco",
+"lon": -71.2167,
+"lat": -28.45,
+"nota": 66
+},
+{
+"comuna": "Freirina",
+"lon": -71.0667,
+"lat": -28.5,
+"nota": 68
+},
+{
+"comuna": "Vallenar",
+"lon": -70.6025,
+"lat": -28.5948,
+"nota": 82
+},
+{
+"comuna": "Alto del Carmen",
+"lon": -70.4623,
+"lat": -28.9336,
+"nota": 75
+},
+{
+"comuna": "La Higuera",
+"lon": -71.2667,
+"lat": -29.5,
+"nota": 58
+},
+{
+"comuna": "La Serena",
+"lon": -71.0612,
+"lat": -29.7892,
+"nota": 75
+},
+{
+"comuna": "Vicuña",
+"lon": -70.7,
+"lat": -30.0167,
+"nota": 72
+},
+{
+"comuna": "Paiguano",
+"lon": -70.5171,
+"lat": -30.0288,
+"nota": 70
+},
+{
+"comuna": "Andacollo",
+"lon": -71.0833,
+"lat": -30.2167,
+"nota": 66
+},
+{
+"comuna": "Coquimbo",
+"lon": -71.3598,
+"lat": -30.2288,
+"nota": 53
+},
+{
+"comuna": "Río Hurtado",
+"lon": -70.7,
+"lat": -30.2667,
+"nota": 74
+},
+{
+"comuna": "Ovalle",
+"lon": -71.4062,
+"lat": -30.674,
+"nota": 53
+},
+{
+"comuna": "Monte Patria",
+"lon": -70.9333,
+"lat": -30.6833,
+"nota": 64
+},
+{
+"comuna": "Punitaqui",
+"lon": -71.2667,
+"lat": -30.9,
+"nota": 74
+},
+{
+"comuna": "Combarbalá",
+"lon": -71.05,
+"lat": -31.1667,
+"nota": 65
+},
+{
+"comuna": "Canela",
+"lon": -71.45,
+"lat": -31.4,
+"nota": 81
+},
+{
+"comuna": "Illapel",
+"lon": -70.9706,
+"lat": -31.5493,
+"nota": 67
+},
+{
+"comuna": "Salamanca",
+"lon": -70.9667,
+"lat": -31.7667,
+"nota": 72
+},
+{
+"comuna": "Los Vilos",
+"lon": -71.5167,
+"lat": -31.9,
+"nota": 73
+},
+{
+"comuna": "Petorca",
+"lon": -70.9333,
+"lat": -32.25,
+"nota": 64
+},
+{
+"comuna": "La Ligua",
+"lon": -71.2721,
+"lat": -32.3537,
+"nota": 68
+},
+{
+"comuna": "Cabildo",
+"lon": -71.0664,
+"lat": -32.4267,
+"nota": 68
+},
+{
+"comuna": "Papudo",
+"lon": -71.45,
+"lat": -32.5167,
+"nota": 60
+},
+{
+"comuna": "Zapallar",
+"lon": -71.34,
+"lat": -32.59,
+"nota": 66
+},
+{
+"comuna": "Catemu",
+"lon": -71.0333,
+"lat": -32.6333,
+"nota": 56
+},
+{
+"comuna": "Putaendo",
+"lon": -70.7333,
+"lat": -32.6333,
+"nota": null
+},
+{
+"comuna": "Nogales",
+"lon": -71.2333,
+"lat": -32.7167,
+"nota": 61
+},
+{
+"comuna": "Puchuncaví",
+"lon": -71.4111,
+"lat": -32.7176,
+"nota": 54
+},
+{
+"comuna": "San Felipe",
+"lon": -70.7537,
+"lat": -32.7364,
+"nota": 63
+},
+{
+"comuna": "Santa María",
+"lon": -70.6667,
+"lat": -32.75,
+"nota": 87
+},
+{
+"comuna": "La Calera",
+"lon": -71.2167,
+"lat": -32.7833,
+"nota": 65
+},
+{
+"comuna": "Quintero",
+"lon": -71.5333,
+"lat": -32.7833,
+"nota": 79
+},
+{
+"comuna": "Hijuelas",
+"lon": -71.1667,
+"lat": -32.8,
+"nota": 84
+},
+{
+"comuna": "Panquehue",
+"lon": -70.8333,
+"lat": -32.8,
+"nota": 65
+},
+{
+"comuna": "San Esteban",
+"lon": -70.5833,
+"lat": -32.8,
+"nota": 62
+},
+{
+"comuna": "La Cruz",
+"lon": -71.2333,
+"lat": -32.8167,
+"nota": 60
+},
+{
+"comuna": "Rinconada",
+"lon": -70.7,
+"lat": -32.8333,
+"nota": 74
+},
+{
+"comuna": "Calle Larga",
+"lon": -70.6333,
+"lat": -32.85,
+"nota": 53
+},
+{
+"comuna": "Llaillay",
+"lon": -70.9667,
+"lat": -32.85,
+"nota": 70
+},
+{
+"comuna": "Quillota",
+"lon": -71.273,
+"lat": -32.9046,
+"nota": 71
+},
+{
+"comuna": "Concón",
+"lon": -71.5167,
+"lat": -32.9167,
+"nota": 65
+},
+{
+"comuna": "Los Andes",
+"lon": -70.2399,
+"lat": -32.9503,
+"nota": 74
+},
+{
+"comuna": "Limache",
+"lon": -71.2833,
+"lat": -32.9833,
+"nota": 69
+},
+{
+"comuna": "Olmué",
+"lon": -71.2,
+"lat": -33.0,
+"nota": 68
+},
+{
+"comuna": "Viña del Mar",
+"lon": -71.5159,
+"lat": -33.0288,
+"nota": 74
+},
+{
+"comuna": "Villa Alemana",
+"lon": -71.3304,
+"lat": -33.0679,
+"nota": 77
+},
+{
+"comuna": "Tiltil",
+"lon": -70.9333,
+"lat": -33.0833,
+"nota": 69
+},
+{
+"comuna": "Valparaíso",
+"lon": -71.5735,
+"lat": -33.1298,
+"nota": 73
+},
+{
+"comuna": "Quilpué",
+"lon": -71.2543,
+"lat": -33.1473,
+"nota": 75
+},
+{
+"comuna": "Colina",
+"lon": -70.6749,
+"lat": -33.2023,
+"nota": 59
+},
+{
+"comuna": "Lampa",
+"lon": -70.9,
+"lat": -33.2833,
+"nota": 62
+},
+{
+"comuna": "Casablanca",
+"lon": -71.4167,
+"lat": -33.3167,
+"nota": 71
+},
+{
+"comuna": "Conchalí",
+"lon": -70.6167,
+"lat": -33.35,
+"nota": 71
+},
+{
+"comuna": "Huechuraba",
+"lon": -70.6667,
+"lat": -33.35,
+"nota": 58
+},
+{
+"comuna": "Lo Barnechea",
+"lon": -70.5167,
+"lat": -33.35,
+"nota": 63
+},
+{
+"comuna": "Quilicura",
+"lon": -70.75,
+"lat": -33.3667,
+"nota": 74
+},
+{
+"comuna": "Algarrobo",
+"lon": -71.6681,
+"lat": -33.3693,
+"nota": 88
+},
+{
+"comuna": "Curacaví",
+"lon": -71.15,
+"lat": -33.4,
+"nota": 65
+},
+{
+"comuna": "El Quisco",
+"lon": -71.7,
+"lat": -33.4,
+"nota": 80
+},
+{
+"comuna": "Renca",
+"lon": -70.7333,
+"lat": -33.4,
+"nota": 50
+},
+{
+"comuna": "Vitacura",
+"lon": -70.6,
+"lat": -33.4,
+"nota": 53
+},
+{
+"comuna": "Independencia",
+"lon": -70.6645,
+"lat": -33.4146,
+"nota": 55
+},
+{
+"comuna": "Cerro Navia",
+"lon": -70.7167,
+"lat": -33.4167,
+"nota": 73
+},
+{
+"comuna": "Las Condes",
+"lon": -70.5833,
+"lat": -33.4167,
+"nota": 81
+},
+{
+"comuna": "Recoleta",
+"lon": -70.65,
+"lat": -33.4167,
+"nota": 71
+},
+{
+"comuna": "Lo Prado",
+"lon": -70.7167,
+"lat": -33.4333,
+"nota": 67
+},
+{
+"comuna": "Providencia",
+"lon": -70.6167,
+"lat": -33.4333,
+"nota": 68
+},
+{
+"comuna": "Pudahuel",
+"lon": -70.7167,
+"lat": -33.4333,
+"nota": 75
+},
+{
+"comuna": "El Tabo",
+"lon": -71.6667,
+"lat": -33.45,
+"nota": 62
+},
+{
+"comuna": "La Reina",
+"lon": -70.55,
+"lat": -33.45,
+"nota": 73
+},
+{
+"comuna": "Quinta Normal",
+"lon": -70.7,
+"lat": -33.45,
+"nota": 54
+},
+{
+"comuna": "Santiago",
+"lon": -70.6667,
+"lat": -33.45,
+"nota": 67
+},
+{
+"comuna": "Estación Central",
+"lon": -70.6789,
+"lat": -33.4519,
+"nota": 61
+},
+{
+"comuna": "Ñuñoa",
+"lon": -70.6,
+"lat": -33.4667,
+"nota": 71
+},
+{
+"comuna": "Cerrillos",
+"lon": -70.7,
+"lat": -33.4833,
+"nota": 68
+},
+{
+"comuna": "Peñalolén",
+"lon": -70.5333,
+"lat": -33.4833,
+"nota": 83
+},
+{
+"comuna": "San Miguel",
+"lon": -70.6499,
+"lat": -33.486,
+"nota": 54
+},
+{
+"comuna": "Macul",
+"lon": -70.5995,
+"lat": -33.4876,
+"nota": 80
+},
+{
+"comuna": "Pedro Aguirre Cerda",
+"lon": -70.677,
+"lat": -33.4926,
+"nota": 71
+},
+{
+"comuna": "San Joaquín",
+"lon": -70.6167,
+"lat": -33.5,
+"nota": 72
+},
+{
+"comuna": "Maipú",
+"lon": -70.7667,
+"lat": -33.5167,
+"nota": 62
+},
+{
+"comuna": "Lo Espejo",
+"lon": -70.7167,
+"lat": -33.5333,
+"nota": 76
+},
+{
+"comuna": "María Pinto",
+"lon": -71.1333,
+"lat": -33.5333,
+"nota": 77
+},
+{
+"comuna": "La Cisterna",
+"lon": -70.6641,
+"lat": -33.5348,
+"nota": 71
+},
+{
+"comuna": "San Ramón",
+"lon": -70.6438,
+"lat": -33.5428,
+"nota": 66
+},
+{
+"comuna": "La Granja",
+"lon": -70.6319,
+"lat": -33.5431,
+"nota": 68
+},
+{
+"comuna": "Cartagena",
+"lon": -71.6,
+"lat": -33.55,
+"nota": 56
+},
+{
+"comuna": "La Florida",
+"lon": -70.5667,
+"lat": -33.55,
+"nota": 65
+},
+{
+"comuna": "El Bosque",
+"lon": -70.6667,
+"lat": -33.5667,
+"nota": 76
+},
+{
+"comuna": "Padre Hurtado",
+"lon": -70.8333,
+"lat": -33.5667,
+"nota": 57
+},
+{
+"comuna": "San Antonio",
+"lon": -71.6096,
+"lat": -33.571,
+"nota": 72
+},
+{
+"comuna": "La Pintana",
+"lon": -70.6167,
+"lat": -33.5833,
+"nota": 81
+},
+{
+"comuna": "San Bernardo",
+"lon": -70.7167,
+"lat": -33.6,
+"nota": 67
+},
+{
+"comuna": "Juan Fernández",
+"lon": -78.8667,
+"lat": -33.6167,
+"nota": 62
+},
+{
+"comuna": "Peñaflor",
+"lon": -70.9167,
+"lat": -33.6167,
+"nota": 64
+},
+{
+"comuna": "Puente Alto",
+"lon": -70.5833,
+"lat": -33.6167,
+"nota": 80
+},
+{
+"comuna": "San José de Maipo",
+"lon": -70.3667,
+"lat": -33.6333,
+"nota": 72
+},
+{
+"comuna": "Santo Domingo",
+"lon": -71.65,
+"lat": -33.6333,
+"nota": 69
+},
+{
+"comuna": "Pirque",
+"lon": -70.5729,
+"lat": -33.6352,
+"nota": 62
+},
+{
+"comuna": "Calera de Tango",
+"lon": -70.8167,
+"lat": -33.65,
+"nota": 69
+},
+{
+"comuna": "Talagante",
+"lon": -70.9333,
+"lat": -33.6667,
+"nota": 76
+},
+{
+"comuna": "El Monte",
+"lon": -71.0167,
+"lat": -33.6833,
+"nota": 68
+},
+{
+"comuna": "Melipilla",
+"lon": -71.2146,
+"lat": -33.6855,
+"nota": 64
+},
+{
+"comuna": "Buin",
+"lon": -70.75,
+"lat": -33.7333,
+"nota": 73
+},
+{
+"comuna": "Isla de Maipo",
+"lon": -70.9,
+"lat": -33.75,
+"nota": 53
+},
+{
+"comuna": "Paine",
+"lon": -70.75,
+"lat": -33.8167,
+"nota": 61
+},
+{
+"comuna": "San Pedro",
+"lon": -71.4667,
+"lat": -33.9,
+"nota": 61
+},
+{
+"comuna": "Navidad",
+"lon": -71.8333,
+"lat": -33.9333,
+"nota": 71
+},
+{
+"comuna": "Mostazal",
+"lon": -70.7,
+"lat": -33.9833,
+"nota": 66
+},
+{
+"comuna": "Alhué",
+"lon": -71.1,
+"lat": -34.0333,
+"nota": 61
+},
+{
+"comuna": "Codegua",
+"lon": -70.6667,
+"lat": -34.0333,
+"nota": 69
+},
+{
+"comuna": "Graneros",
+"lon": -70.7265,
+"lat": -34.0646,
+"nota": 83
+},
+{
+"comuna": "Litueche",
+"lon": -71.7333,
+"lat": -34.1167,
+"nota": 68
+},
+{
+"comuna": "Rancagua",
+"lon": -70.8166,
+"lat": -34.1261,
+"nota": 83
+},
+{
+"comuna": "Machalí",
+"lon": -70.6511,
+"lat": -34.1826,
+"nota": 58
+},
+{
+"comuna": "La Estrella",
+"lon": -71.6667,
+"lat": -34.2,
+"nota": 72
+},
+{
+"comuna": "Olivar",
+"lon": -70.8176,
+"lat": -34.21,
+"nota": 67
+},
+{
+"comuna": "Doñihue",
+"lon": -70.9667,
+"lat": -34.2333,
+"nota": 64
+},
+{
+"comuna": "Coinco",
+"lon": -70.9667,
+"lat": -34.2667,
+"nota": 47
+},
+{
+"comuna": "Requínoa",
+"lon": -70.8333,
+"lat": -34.2833,
+"nota": 70
+},
+{
+"comuna": "Coltauco",
+"lon": -71.1,
+"lat": -34.3,
+"nota": 70
+},
+{
+"comuna": "Las Cabras",
+"lon": -71.3167,
+"lat": -34.3,
+"nota": 78
+},
+{
+"comuna": "Pichidegua",
+"lon": -71.3,
+"lat": -34.35,
+"nota": 62
+},
+{
+"comuna": "Quinta de Tilcoco",
+"lon": -70.964,
+"lat": -34.3546,
+"nota": 74
+},
+{
+"comuna": "Pichilemu",
+"lon": -71.9107,
+"lat": -34.3841,
+"nota": 74
+},
+{
+"comuna": "Marchihue",
+"lon": -71.6333,
+"lat": -34.4,
+"nota": 70
+},
+{
+"comuna": "Peumo",
+"lon": -71.1667,
+"lat": -34.4,
+"nota": 69
+},
+{
+"comuna": "Rengo",
+"lon": -70.8625,
+"lat": -34.4069,
+"nota": 62
+},
+{
+"comuna": "San Vicente",
+"lon": -71.0775,
+"lat": -34.4386,
+"nota": 65
+},
+{
+"comuna": "Malloa",
+"lon": -70.95,
+"lat": -34.45,
+"nota": 70
+},
+{
+"comuna": "Peralillo",
+"lon": -71.4833,
+"lat": -34.4833,
+"nota": 76
+},
+{
+"comuna": "Palmilla",
+"lon": -71.3667,
+"lat": -34.6,
+"nota": 74
+},
+{
+"comuna": "Pumanque",
+"lon": -71.6667,
+"lat": -34.6,
+"nota": 74
+},
+{
+"comuna": "Placilla",
+"lon": -71.1167,
+"lat": -34.6333,
+"nota": 80
+},
+{
+"comuna": "Santa Cruz",
+"lon": -71.3667,
+"lat": -34.6333,
+"nota": 64
+},
+{
+"comuna": "Paredones",
+"lon": -71.8992,
+"lat": -34.6481,
+"nota": 65
+},
+{
+"comuna": "Nancagua",
+"lon": -71.2167,
+"lat": -34.6667,
+"nota": 83
+},
+{
+"comuna": "Chimbarongo",
+"lon": -71.0403,
+"lat": -34.7089,
+"nota": 71
+},
+{
+"comuna": "Lolol",
+"lon": -71.6447,
+"lat": -34.7286,
+"nota": null
+},
+{
+"comuna": "Chépica",
+"lon": -71.2833,
+"lat": -34.7333,
+"nota": 68
+},
+{
+"comuna": "San Fernando",
+"lon": -70.6033,
+"lat": -34.7433,
+"nota": 72
+},
+{
+"comuna": "Teno",
+"lon": -71.1833,
+"lat": -34.8667,
+"nota": 69
+},
+{
+"comuna": "Vichuquén",
+"lon": -72.0,
+"lat": -34.8833,
+"nota": 73
+},
+{
+"comuna": "Rauco",
+"lon": -71.3167,
+"lat": -34.9333,
+"nota": 66
+},
+{
+"comuna": "Romeral",
+"lon": -71.1333,
+"lat": -34.9667,
+"nota": 62
+},
+{
+"comuna": "Hualañé",
+"lon": -71.8048,
+"lat": -34.9765,
+"nota": 78
+},
+{
+"comuna": "Licantén",
+"lon": -72.0,
+"lat": -34.9833,
+"nota": 67
+},
+{
+"comuna": "Sagrada Familia",
+"lon": -71.3833,
+"lat": -35.0,
+"nota": 67
+},
+{
+"comuna": "Curepto",
+"lon": -72.0167,
+"lat": -35.0833,
+"nota": 58
+},
+{
+"comuna": "Molina",
+"lon": -71.3056,
+"lat": -35.1131,
+"nota": 83
+},
+{
+"comuna": "Curicó",
+"lon": -70.8957,
+"lat": -35.1991,
+"nota": 63
+},
+{
+"comuna": "Río Claro",
+"lon": -71.2667,
+"lat": -35.2833,
+"nota": 73
+},
+{
+"comuna": "San Rafael",
+"lon": -71.5333,
+"lat": -35.3167,
+"nota": 64
+},
+{
+"comuna": "Constitución",
+"lon": -72.4167,
+"lat": -35.3333,
+"nota": 82
+},
+{
+"comuna": "Pelarco",
+"lon": -71.45,
+"lat": -35.3833,
+"nota": 62
+},
+{
+"comuna": "Pencahue",
+"lon": -71.8167,
+"lat": -35.4,
+"nota": 61
+},
+{
+"comuna": "Talca",
+"lon": -71.6028,
+"lat": -35.428,
+"nota": 74
+},
+{
+"comuna": "Maule",
+"lon": -71.7,
+"lat": -35.5333,
+"nota": 66
+},
+{
+"comuna": "San Clemente",
+"lon": -71.4833,
+"lat": -35.55,
+"nota": 72
+},
+{
+"comuna": "Empedrado",
+"lon": -72.2833,
+"lat": -35.6,
+"nota": 71
+},
+{
+"comuna": "San Javier",
+"lon": -71.9271,
+"lat": -35.629,
+"nota": 77
+},
+{
+"comuna": "Villa Alegre",
+"lon": -71.75,
+"lat": -35.6667,
+"nota": 74
+},
+{
+"comuna": "Colbún",
+"lon": -71.4167,
+"lat": -35.7,
+"nota": 64
+},
+{
+"comuna": "Chanco",
+"lon": -72.5333,
+"lat": -35.7333,
+"nota": 82
+},
+{
+"comuna": "Yerbas Buenas",
+"lon": -71.5833,
+"lat": -35.75,
+"nota": 60
+},
+{
+"comuna": "Pelluhue",
+"lon": -72.577,
+"lat": -35.815,
+"nota": 64
+},
+{
+"comuna": "Linares",
+"lon": -71.3321,
+"lat": -35.9581,
+"nota": 64
+},
+{
+"comuna": "Longaví",
+"lon": -71.6833,
+"lat": -35.9667,
+"nota": 65
+},
+{
+"comuna": "Cauquenes",
+"lon": -72.28,
+"lat": -35.9714,
+"nota": 67
+},
+{
+"comuna": "Retiro",
+"lon": -71.7667,
+"lat": -36.05,
+"nota": 82
+},
+{
+"comuna": "Cobquecura",
+"lon": -72.7833,
+"lat": -36.1333,
+"nota": 76
+},
+{
+"comuna": "Parral",
+"lon": -71.8333,
+"lat": -36.15,
+"nota": 75
+},
+{
+"comuna": "Quirihue",
+"lon": -72.5409,
+"lat": -36.2827,
+"nota": 64
+},
+{
+"comuna": "Ñiquén",
+"lon": -71.9,
+"lat": -36.3,
+"nota": 70
+},
+{
+"comuna": "Ninhue",
+"lon": -72.4,
+"lat": -36.4,
+"nota": 59
+},
+{
+"comuna": "San Carlos",
+"lon": -71.9667,
+"lat": -36.4167,
+"nota": 69
+},
+{
+"comuna": "Trehuaco",
+"lon": -72.6667,
+"lat": -36.4333,
+"nota": 61
+},
+{
+"comuna": "Coelemu",
+"lon": -72.7023,
+"lat": -36.4876,
+"nota": 86
+},
+{
+"comuna": "San Nicolás",
+"lon": -72.2167,
+"lat": -36.5,
+"nota": 64
+},
+{
+"comuna": "Portezuelo",
+"lon": -72.4665,
+"lat": -36.5464,
+"nota": 75
+},
+{
+"comuna": "San Fabián",
+"lon": -71.55,
+"lat": -36.55,
+"nota": 61
+},
+{
+"comuna": "Coihueco",
+"lon": -71.8333,
+"lat": -36.6167,
+"nota": 62
+},
+{
+"comuna": "Tomé",
+"lon": -72.9575,
+"lat": -36.6171,
+"nota": 73
+},
+{
+"comuna": "Chillán",
+"lon": -72.1282,
+"lat": -36.6175,
+"nota": 58
+},
+{
+"comuna": "Chillán Viejo",
+"lon": -72.1317,
+"lat": -36.6229,
+"nota": null
+},
+{
+"comuna": "Ránquil",
+"lon": -72.55,
+"lat": -36.65,
+"nota": 52
+},
+{
+"comuna": "Pinto",
+"lon": -71.9,
+"lat": -36.7,
+"nota": null
+},
+{
+"comuna": "Quillón",
+"lon": -72.4667,
+"lat": -36.7333,
+"nota": 88
+},
+{
+"comuna": "Penco",
+"lon": -72.9939,
+"lat": -36.7386,
+"nota": 65
+},
+{
+"comuna": "Bulnes",
+"lon": -72.2984,
+"lat": -36.7424,
+"nota": 69
+},
+{
+"comuna": "Talcahuano",
+"lon": -73.0982,
+"lat": -36.7434,
+"nota": 69
+},
+{
+"comuna": "Hualpén",
+"lon": -73.0833,
+"lat": -36.7833,
+"nota": null
+},
+{
+"comuna": "San Ignacio",
+"lon": -72.0304,
+"lat": -36.7998,
+"nota": 73
+},
+{
+"comuna": "Florida",
+"lon": -72.6667,
+"lat": -36.8167,
+"nota": 77
+},
+{
+"comuna": "Concepción",
+"lon": -73.0503,
+"lat": -36.8269,
+"nota": 70
+},
+{
+"comuna": "San Pedro de la Paz",
+"lon": -73.1031,
+"lat": -36.8408,
+"nota": 78
+},
+{
+"comuna": "El Carmen",
+"lon": -72.0333,
+"lat": -36.9,
+"nota": 46
+},
+{
+"comuna": "Chiguayante",
+"lon": -73.0167,
+"lat": -36.9167,
+"nota": 67
+},
+{
+"comuna": "Pemuco",
+"lon": -72.1,
+"lat": -36.9667,
+"nota": 72
+},
+{
+"comuna": "Hualqui",
+"lon": -72.9384,
+"lat": -36.9759,
+"nota": 63
+},
+{
+"comuna": "Coronel",
+"lon": -73.1333,
+"lat": -37.0167,
+"nota": 63
+},
+{
+"comuna": "Cabrero",
+"lon": -72.4,
+"lat": -37.0333,
+"nota": 74
+},
+{
+"comuna": "Lota",
+"lon": -73.1563,
+"lat": -37.0944,
+"nota": 70
+},
+{
+"comuna": "Yungay",
+"lon": -72.0167,
+"lat": -37.1167,
+"nota": 72
+},
+{
+"comuna": "Yumbel",
+"lon": -72.5333,
+"lat": -37.1333,
+"nota": 76
+},
+{
+"comuna": "Santa Juana",
+"lon": -72.9333,
+"lat": -37.1667,
+"nota": 79
+},
+{
+"comuna": "Arauco",
+"lon": -73.3175,
+"lat": -37.2463,
+"nota": 79
+},
+{
+"comuna": "Laja",
+"lon": -72.7,
+"lat": -37.2667,
+"nota": 85
+},
+{
+"comuna": "San Rosendo",
+"lon": -72.7167,
+"lat": -37.2667,
+"nota": 70
+},
+{
+"comuna": "Tucapel",
+"lon": -71.95,
+"lat": -37.2833,
+"nota": 76
+},
+{
+"comuna": "Antuco",
+"lon": -71.6833,
+"lat": -37.3333,
+"nota": 71
+},
+{
+"comuna": "Curanilahue",
+"lon": -73.35,
+"lat": -37.4667,
+"nota": null
+},
+{
+"comuna": "Quilleco",
+"lon": -71.9667,
+"lat": -37.4667,
+"nota": 71
+},
+{
+"comuna": "Los Ángeles",
+"lon": -72.3517,
+"lat": -37.4707,
+"nota": 81
+},
+{
+"comuna": "Nacimiento",
+"lon": -72.6667,
+"lat": -37.5,
+"nota": 53
+},
+{
+"comuna": "Negrete",
+"lon": -72.5167,
+"lat": -37.5833,
+"nota": 63
+},
+{
+"comuna": "Los Álamos",
+"lon": -73.4667,
+"lat": -37.6167,
+"nota": 67
+},
+{
+"comuna": "Santa Bárbara",
+"lon": -72.0167,
+"lat": -37.6667,
+"nota": 68
+},
+{
+"comuna": "Lebu",
+"lon": -73.5906,
+"lat": -37.6778,
+"nota": 78
+},
+{
+"comuna": "Quilaco",
+"lon": -72.0064,
+"lat": -37.6844,
+"nota": 74
+},
+{
+"comuna": "Mulchén",
+"lon": -72.2333,
+"lat": -37.7167,
+"nota": 77
+},
+{
+"comuna": "Renaico",
+"lon": -72.5757,
+"lat": -37.7178,
+"nota": 75
+},
+{
+"comuna": "Angol",
+"lon": -72.7954,
+"lat": -37.7691,
+"nota": 59
+},
+{
+"comuna": "Cañete",
+"lon": -73.3833,
+"lat": -37.8,
+"nota": 68
+},
+{
+"comuna": "Collipulli",
+"lon": -72.4333,
+"lat": -37.95,
+"nota": 81
+},
+{
+"comuna": "Los Sauces",
+"lon": -72.8333,
+"lat": -37.9667,
+"nota": 51
+},
+{
+"comuna": "Contulmo",
+"lon": -73.2333,
+"lat": -38.0,
+"nota": 79
+},
+{
+"comuna": "Purén",
+"lon": -73.0833,
+"lat": -38.0167,
+"nota": 79
+},
+{
+"comuna": "Alto Biobío",
+"lon": -71.3167,
+"lat": -38.05,
+"nota": 75
+},
+{
+"comuna": "Ercilla",
+"lon": -72.3833,
+"lat": -38.05,
+"nota": 78
+},
+{
+"comuna": "Lumaco",
+"lon": -72.9167,
+"lat": -38.15,
+"nota": 69
+},
+{
+"comuna": "Victoria",
+"lon": -72.3333,
+"lat": -38.2167,
+"nota": 87
+},
+{
+"comuna": "Traiguén",
+"lon": -72.6833,
+"lat": -38.25,
+"nota": 71
+},
+{
+"comuna": "Tirúa",
+"lon": -73.5,
+"lat": -38.3333,
+"nota": 80
+},
+{
+"comuna": "Galvarino",
+"lon": -72.7833,
+"lat": -38.4,
+"nota": 80
+},
+{
+"comuna": "Perquenco",
+"lon": -72.3833,
+"lat": -38.4167,
+"nota": 72
+},
+{
+"comuna": "Curacautín",
+"lon": -71.8833,
+"lat": -38.4333,
+"nota": 58
+},
+{
+"comuna": "Lonquimay",
+"lon": -71.2333,
+"lat": -38.4333,
+"nota": 74
+},
+{
+"comuna": "Lautaro",
+"lon": -72.435,
+"lat": -38.5292,
+"nota": 78
+},
+{
+"comuna": "Cholchol",
+"lon": -72.85,
+"lat": -38.6,
+"nota": 68
+},
+{
+"comuna": "Temuco",
+"lon": -72.6633,
+"lat": -38.6731,
+"nota": 66
+},
+{
+"comuna": "Carahue",
+"lon": -73.1667,
+"lat": -38.7,
+"nota": 81
+},
+{
+"comuna": "Nueva Imperial",
+"lon": -72.95,
+"lat": -38.7333,
+"nota": 63
+},
+{
+"comuna": "Saavedra",
+"lon": -73.4,
+"lat": -38.7833,
+"nota": 70
+},
+{
+"comuna": "Padre Las Casas",
+"lon": -72.5793,
+"lat": -38.792,
+"nota": 62
+},
+{
+"comuna": "Melipeuco",
+"lon": -71.7,
+"lat": -38.85,
+"nota": 81
+},
+{
+"comuna": "Cunco",
+"lon": -72.0333,
+"lat": -38.9167,
+"nota": 77
+},
+{
+"comuna": "Freire",
+"lon": -72.6333,
+"lat": -38.95,
+"nota": 69
+},
+{
+"comuna": "Teodoro Schmidt",
+"lon": -73.05,
+"lat": -38.9667,
+"nota": 67
+},
+{
+"comuna": "Pitrufquén",
+"lon": -72.65,
+"lat": -38.9833,
+"nota": 69
+},
+{
+"comuna": "Gorbea",
+"lon": -72.6833,
+"lat": -39.1,
+"nota": 69
+},
+{
+"comuna": "Vilcún",
+"lon": -72.3794,
+"lat": -39.1183,
+"nota": 80
+},
+{
+"comuna": "Toltén",
+"lon": -73.1656,
+"lat": -39.1786,
+"nota": 67
+},
+{
+"comuna": "Pucón",
+"lon": -71.9667,
+"lat": -39.2667,
+"nota": 82
+},
+{
+"comuna": "Villarrica",
+"lon": -72.2274,
+"lat": -39.2781,
+"nota": 69
+},
+{
+"comuna": "Curarrehue",
+"lon": -71.583,
+"lat": -39.35,
+"nota": 74
+},
+{
+"comuna": "Loncoche",
+"lon": -72.6333,
+"lat": -39.3667,
+"nota": 77
+},
+{
+"comuna": "Lanco",
+"lon": -72.6215,
+"lat": -39.5121,
+"nota": 88
+},
+{
+"comuna": "Mariquina",
+"lon": -72.9617,
+"lat": -39.5391,
+"nota": 71
+},
+{
+"comuna": "Máfil",
+"lon": -72.95,
+"lat": -39.65,
+"nota": 72
+},
+{
+"comuna": "Panguipulli",
+"lon": -72.0299,
+"lat": -39.7146,
+"nota": 66
+},
+{
+"comuna": "Valdivia",
+"lon": -73.1751,
+"lat": -39.8178,
+"nota": 68
+},
+{
+"comuna": "Los Lagos",
+"lon": -72.8333,
+"lat": -39.85,
+"nota": 67
+},
+{
+"comuna": "Corral",
+"lon": -73.4325,
+"lat": -39.8883,
+"nota": 68
+},
+{
+"comuna": "Paillaco",
+"lon": -72.8727,
+"lat": -40.0706,
+"nota": 72
+},
+{
+"comuna": "Futrono",
+"lon": -72.4,
+"lat": -40.1333,
+"nota": 64
+},
+{
+"comuna": "La Unión",
+"lon": -73.0822,
+"lat": -40.2952,
+"nota": 68
+},
+{
+"comuna": "Lago Ranco",
+"lon": -72.5,
+"lat": -40.3167,
+"nota": 61
+},
+{
+"comuna": "San Pablo",
+"lon": -73.0167,
+"lat": -40.4,
+"nota": 62
+},
+{
+"comuna": "Río Bueno",
+"lon": -72.5357,
+"lat": -40.4959,
+"nota": 77
+},
+{
+"comuna": "San Juan de la Costa",
+"lon": -73.4,
+"lat": -40.5167,
+"nota": 67
+},
+{
+"comuna": "Osorno",
+"lon": -73.1336,
+"lat": -40.5739,
+"nota": 48
+},
+{
+"comuna": "Puyehue",
+"lon": -72.6167,
+"lat": -40.6667,
+"nota": 76
+},
+{
+"comuna": "Río Negro",
+"lon": -73.2161,
+"lat": -40.7961,
+"nota": 61
+},
+{
+"comuna": "Purranque",
+"lon": -73.1667,
+"lat": -40.9167,
+"nota": 59
+},
+{
+"comuna": "Puerto Octay",
+"lon": -72.9,
+"lat": -40.9667,
+"nota": 77
+},
+{
+"comuna": "Frutillar",
+"lon": -73.0956,
+"lat": -41.0872,
+"nota": 68
+},
+{
+"comuna": "Fresia",
+"lon": -73.6065,
+"lat": -41.1544,
+"nota": 68
+},
+{
+"comuna": "Puerto Varas",
+"lon": -72.3881,
+"lat": -41.1914,
+"nota": 67
+},
+{
+"comuna": "Llanquihue",
+"lon": -73.0167,
+"lat": -41.25,
+"nota": 77
+},
+{
+"comuna": "Los Muermos",
+"lon": -73.4833,
+"lat": -41.4,
+"nota": 68
+},
+{
+"comuna": "Puerto Montt",
+"lon": -72.7953,
+"lat": -41.4892,
+"nota": 70
+},
+{
+"comuna": "Cochamó",
+"lon": -72.3167,
+"lat": -41.5,
+"nota": 65
+},
+{
+"comuna": "Maullín",
+"lon": -73.6,
+"lat": -41.6167,
+"nota": 75
+},
+{
+"comuna": "Calbuco",
+"lon": -73.1951,
+"lat": -41.7231,
+"nota": 77
+},
+{
+"comuna": "Hualaihué",
+"lon": -72.6833,
+"lat": -42.0167,
+"nota": 72
+},
+{
+"comuna": "Ancud",
+"lon": -73.8022,
+"lat": -42.0176,
+"nota": 68
+},
+{
+"comuna": "Quemchi",
+"lon": -73.5167,
+"lat": -42.1333,
+"nota": 72
+},
+{
+"comuna": "Dalcahue",
+"lon": -73.6473,
+"lat": -42.3796,
+"nota": 82
+},
+{
+"comuna": "Curaco de Vélez",
+"lon": -73.5787,
+"lat": -42.4267,
+"nota": 65
+},
+{
+"comuna": "Castro",
+"lon": -73.7643,
+"lat": -42.4824,
+"nota": 68
+},
+{
+"comuna": "Quinchao",
+"lon": -73.4167,
+"lat": -42.5333,
+"nota": 65
+},
+{
+"comuna": "Puqueldón",
+"lon": -73.6763,
+"lat": -42.5993,
+"nota": 66
+},
+{
+"comuna": "Chonchi",
+"lon": -73.9306,
+"lat": -42.6821,
+"nota": 79
+},
+{
+"comuna": "Queilén",
+"lon": -73.4724,
+"lat": -42.8878,
+"nota": 70
+},
+{
+"comuna": "Chaitén",
+"lon": -72.7088,
+"lat": -42.9193,
+"nota": 66
+},
+{
+"comuna": "Quellón",
+"lon": -73.6,
+"lat": -43.1,
+"nota": 73
+},
+{
+"comuna": "Futaleufú",
+"lon": -72.0071,
+"lat": -43.1812,
+"nota": 59
+},
+{
+"comuna": "Palena",
+"lon": -71.9834,
+"lat": -43.6824,
+"nota": 88
+},
+{
+"comuna": "Guaitecas",
+"lon": -73.7333,
+"lat": -43.8833,
+"nota": 88
+},
+{
+"comuna": "Lago Verde",
+"lon": -71.8517,
+"lat": -44.2417,
+"nota": 75
+},
+{
+"comuna": "Cisnes",
+"lon": -72.7,
+"lat": -44.75,
+"nota": 69
+},
+{
+"comuna": "Aysén",
+"lon": -72.7,
+"lat": -45.4,
+"nota": 79
+},
+{
+"comuna": "Coyhaique",
+"lon": -71.9913,
+"lat": -45.5539,
+"nota": 71
+},
+{
+"comuna": "Río Ibáñez",
+"lon": -71.9333,
+"lat": -46.3,
+"nota": 80
+},
+{
+"comuna": "Chile Chico",
+"lon": -72.5847,
+"lat": -46.7668,
+"nota": 69
+},
+{
+"comuna": "Cochrane",
+"lon": -72.7418,
+"lat": -47.3601,
+"nota": 72
+},
+{
+"comuna": "Tortel",
+"lon": -73.5667,
+"lat": -47.8333,
+"nota": 45
+},
+{
+"comuna": "O'Higgins",
+"lon": -72.5667,
+"lat": -48.4667,
+"nota": 75
+},
+{
+"comuna": "Torres del Paine",
+"lon": -72.35,
+"lat": -51.2667,
+"nota": 78
+},
+{
+"comuna": "Natales",
+"lon": -72.5167,
+"lat": -51.7333,
+"nota": 60
+},
+{
+"comuna": "Laguna Blanca",
+"lon": -71.9167,
+"lat": -52.25,
+"nota": 59
+},
+{
+"comuna": "San Gregorio",
+"lon": -69.6833,
+"lat": -52.3167,
+"nota": 63
+},
+{
+"comuna": "Río Verde",
+"lon": -71.4833,
+"lat": -52.65,
+"nota": 57
+},
+{
+"comuna": "Primavera",
+"lon": -69.25,
+"lat": -52.7167,
+"nota": 69
+},
+{
+"comuna": "Punta Arenas",
+"lon": -70.9081,
+"lat": -53.1625,
+"nota": 55
+},
+{
+"comuna": "Porvenir",
+"lon": -70.3667,
+"lat": -53.3,
+"nota": 77
+},
+{
+"comuna": "Timaukel",
+"lon": -69.9,
+"lat": -53.6667,
+"nota": 64
+},
+{
+"comuna": "Cabo de Hornos",
+"lon": -67.6167,
+"lat": -54.9333,
+"nota": 78
+}
+]

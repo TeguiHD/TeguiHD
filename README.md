@@ -1,52 +1,15 @@
-<a href="https://nicoholas.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-oscuro.svg">
-    <img alt="Nicoholas Lopetegui, desarrollador full stack en Chile" src="assets/cabecera-claro.svg" width="100%">
-  </picture>
-</a>
+<a href="https://nicoholas.dev/indice-web-chilena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chile-oscuro.svg"><img align="right" width="24%" alt="Mapa de Chile hecho con las 342 municipalidades continentales, cada una con el color de la nota de su sitio web" src="assets/chile-claro.svg"></picture></a>
 
-Hola, soy Nicoholas. Hago software para la web de punta a punta: la idea, la interfaz, la base de datos y el servidor donde corre, y me quedo cuando hay que mantenerlo.
+Soy Nicoholas Lopetegui, desarrollador full stack en Chile. Trabajo en la Universidad Bernardo O'Higgins y por fuera hago sistemas para colegios, municipios y pymes.
 
-Trabajo en la Universidad Bernardo O'Higgins como técnico de gestión y plataformas académicas. Por fuera desarrollo sistemas a medida para colegios, municipios y pymes de Chile.
+El mapa son las 342 municipalidades del continente, cada una en su comuna. Mientras más resalta el punto, mejor anda su sitio web. Las medí una por una para el [Índice de la Web Chilena](https://nicoholas.dev/indice-web-chilena), junto con otros 465 sitios de ministerios, hospitales, servicios y universidades.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cifras-oscuro.svg">
-  <img alt="809 sitios públicos medidos en el Índice de la Web Chilena. 33 herramientas gratis en nicoholas.dev, sin cuenta. 2 sistemas en producción para un colegio y un municipio." src="assets/cifras-claro.svg" width="100%">
-</picture>
+Lo que tengo publicado:
 
-## En qué estoy
+- [nicoholas.dev](https://nicoholas.dev), mi sitio, con 33 herramientas que corren en el navegador y no piden cuenta: sueldo líquido, boletas de honorarios, RUT, JSON, JWT, imágenes. El código está en [Portafolio](https://github.com/TeguiHD/Portafolio).
+- El [Índice de la Web Chilena](https://nicoholas.dev/indice-web-chilena), con los datos abiertos para descargar.
+- [GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional), gestión escolar para varios colegios a la vez, con asistencia y reportes para el Mineduc.
 
-**[nicoholas.dev](https://nicoholas.dev)** es mi sitio y mi banco de pruebas. Tiene 33 herramientas gratis que corren en tu navegador, sin crear cuenta: sueldo líquido, boletas de honorarios, IVA, RUT, JSON, JWT, Base64, imágenes y más. También tiene un [modo escritorio](https://nicoholas.dev/escritorio) donde las herramientas se abren como aplicaciones. El código está en [Portafolio](https://github.com/TeguiHD/Portafolio).
+Ahora estoy rehaciendo las herramientas para que se sientan como aplicaciones de escritorio.
 
-**[Índice de la Web Chilena](https://nicoholas.dev/indice-web-chilena)** mide uno por uno los sitios de 809 instituciones de Chile en siete dimensiones: velocidad, buscadores, IA, seguridad, correo, privacidad y directorios. Los datos son abiertos y se pueden descargar.
-
-**[GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional)** es un sistema de gestión escolar para varios colegios a la vez, con asistencia, reportes para el Mineduc, doble factor y permisos por rol, hecho con NestJS y React 19.
-
-<p>
-  <a href="https://nicoholas.dev"><img src="assets/sitio.png" alt="Portada de nicoholas.dev" width="49%"></a>
-  <a href="https://nicoholas.dev/indice-web-chilena"><img src="assets/indice.png" alt="Índice de la Web Chilena, edición de diciembre de 2026" width="49%"></a>
-</p>
-<p>
-  <a href="https://nicoholas.dev/herramientas/sueldo-liquido"><img src="assets/herramienta.png" alt="Calculadora de sueldo líquido de nicoholas.dev" width="49%"></a>
-  <a href="https://nicoholas.dev/escritorio"><img src="assets/escritorio.png" alt="Modo escritorio de nicoholas.dev" width="49%"></a>
-</p>
-
-## Con qué trabajo
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-oscuro.svg">
-  <img alt="Next.js, React, TypeScript, Tailwind, Node.js, PostgreSQL, Docker, AWS, Redis, Python y Git" src="assets/tecnologias-claro.svg" width="100%">
-</picture>
-
-## Mi último año
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/actividad-oscuro.svg">
-  <img alt="Actividad en GitHub del último año, un punto por día" src="assets/actividad-claro.svg" width="100%">
-</picture>
-
-<!--total-->859<!--/total--> contribuciones en el último año. Cada punto es un día, y el dibujo se rehace solo cada noche.
-
-## Conversemos
-
-Si tienes un proyecto en mente, escríbeme a [contacto@nicoholas.dev](mailto:contacto@nicoholas.dev), por el [formulario de mi sitio](https://nicoholas.dev/#contacto) o por [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/).
+Me puedes escribir a [contacto@nicoholas.dev](mailto:contacto@nicoholas.dev) o por [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/).
