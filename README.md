@@ -1,15 +1,15 @@
-<a href="https://nicoholas.dev/indice-web-chilena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chile-oscuro.svg"><img align="right" width="24%" alt="Mapa de Chile hecho con las 342 municipalidades continentales, cada una con el color de la nota de su sitio web" src="assets/chile-claro.svg"></picture></a>
+<a href="https://nicoholas.dev/indice-web-chilena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chile-oscuro.svg"><img align="right" width="24%" alt="Map of Chile drawn with its 342 mainland municipalities, each colored by its website score" src="assets/chile-claro.svg"></picture></a>
 
-Soy Nicoholas Lopetegui, desarrollador full stack en Chile. Trabajo en la Universidad Bernardo O'Higgins y por fuera hago sistemas para colegios, municipios y pymes.
+I'm Nicoholas Lopetegui, a full-stack developer in Chile. I build web software end to end, from the interface to the server it runs on, and I stay to maintain it. By day I work on academic platforms at Universidad Bernardo O'Higgins; on the side I build systems for schools, municipalities and small businesses.
 
-El mapa son las 342 municipalidades del continente, cada una en su comuna. Mientras más resalta el punto, mejor anda su sitio web. Las medí una por una para el [Índice de la Web Chilena](https://nicoholas.dev/indice-web-chilena), junto con otros 465 sitios de ministerios, hospitales, servicios y universidades.
+The map is Chile drawn with its 342 mainland municipalities, each one placed in its commune and colored by how well its website scores. I measured every one of them for the [Chilean Web Index](https://nicoholas.dev/indice-web-chilena), along with 465 more sites from ministries, hospitals, public services and universities.
 
-Lo que tengo publicado:
+What I've shipped:
 
-- [nicoholas.dev](https://nicoholas.dev), mi sitio, con 33 herramientas que corren en el navegador y no piden cuenta: sueldo líquido, boletas de honorarios, RUT, JSON, JWT, imágenes. El código está en [Portafolio](https://github.com/TeguiHD/Portafolio).
-- El [Índice de la Web Chilena](https://nicoholas.dev/indice-web-chilena), con los datos abiertos para descargar.
-- [GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional), gestión escolar para varios colegios a la vez, con asistencia y reportes para el Mineduc.
+- [nicoholas.dev](https://nicoholas.dev), my site, with 33 tools that run in the browser and need no account: Chilean payroll and tax calculators, RUT validation, JSON, JWT, image tools. Source in [Portafolio](https://github.com/TeguiHD/Portafolio), with 864 Playwright tests.
+- The [Chilean Web Index](https://nicoholas.dev/indice-web-chilena): speed, accessibility, security, email and AI readiness of 809 public institutions, with open data.
+- [GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional), multi-tenant school management with attendance and reports for Chile's Ministry of Education.
 
-Ahora estoy rehaciendo las herramientas para que se sientan como aplicaciones de escritorio.
+Right now I'm rebuilding those tools so they feel like desktop apps.
 
-Me puedes escribir a [contacto@nicoholas.dev](mailto:contacto@nicoholas.dev) o por [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/).
+Reach me at [contacto@nicoholas.dev](mailto:contacto@nicoholas.dev) or on [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/). ¿Prefieres español? Todo está también en [nicoholas.dev](https://nicoholas.dev).

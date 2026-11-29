@@ -61,11 +61,11 @@ function mapa(tema) {
         const forma = p.nota == null
             ? `<circle cx="${cx}" cy="${cy}" r="2.2" fill="none" stroke="${c.sin}" stroke-width="1"/>`
             : `<circle cx="${cx}" cy="${cy}" r="2.8" fill="${c.escala[tono(p.nota)]}"/>`;
-        return `<g style="animation-delay:${ret}s"><title>${p.comuna}${p.nota == null ? ": sin nota" : `: ${p.nota}`}</title>${forma}</g>`;
+        return `<g style="animation-delay:${ret}s"><title>${p.comuna}${p.nota == null ? ": no score" : `: ${p.nota}`}</title>${forma}</g>`;
     }).join("");
     const base = H - 14, l0 = mx + 40;
     const leyenda = c.escala.map((col, i) => `<circle cx="${l0 + i * 14}" cy="${base - 4.5}" r="4.5" fill="${col}"/>`).join("");
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Mapa de Chile con las ${puntos.length} municipalidades continentales, cada una con el color de la nota de su sitio en el Índice de la Web Chilena">
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Map of Chile drawn with its ${puntos.length} mainland municipalities, each colored by its website score in the Chilean Web Index">
 <style>g{opacity:0;animation:sale .7s cubic-bezier(.2,.7,.3,1) forwards;transform-box:fill-box;transform-origin:center}
 @keyframes sale{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion: reduce){g{opacity:1;animation:none}}</style>
@@ -73,9 +73,9 @@ function mapa(tema) {
 ${circulos}
 <path fill="${c.texto}" d="${trazo(f600, "Arica", x(-70.3) - 12, y(-18.48) + 5, 14, "fin")}"/>
 <path fill="${c.texto}" d="${trazo(f600, "Cabo de Hornos", x(-67.6) - 14, y(-55.6) + 5, 14, "fin")}"/>
-<path fill="${c.texto}" d="${trazo(f400, "peor", l0 - 9, base, 13, "fin")}"/>
+<path fill="${c.texto}" d="${trazo(f400, "worse", l0 - 9, base, 13, "fin")}"/>
 ${leyenda}
-<path fill="${c.texto}" d="${trazo(f400, "mejor", l0 + 4 * 14 + 9, base, 13)}"/>
+<path fill="${c.texto}" d="${trazo(f400, "better", l0 + 4 * 14 + 9, base, 13)}"/>
 </svg>
 `;
 }
