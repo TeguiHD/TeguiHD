@@ -7,7 +7,7 @@ The street above is the home page of [devnico.cl](https://devnico.cl). As you sc
 ### Worth opening
 
 - **[Tools](https://devnico.cl/herramientas).** 53 of them, in Spanish, with no account: Chilean payroll and tax, RUT validation, PDFs, JSON, JWT, images. Most never send your file anywhere.
-- **[Games](https://devnico.cl/juegos).** 18, many of them Chilean: rayuela, dudo, taca-taca and kite fighting in 3D, against a bot or a friend with a link.
+- **[Games](https://devnico.cl/juegos).** 21, many of them Chilean: rayuela, dudo, taca-taca and a water-balloon fight in 3D, and carioca, the family card game, against bots or friends with a link. In Turno de noche you fix five broken servers from a terminal.
 - **[AI in the browser](https://devnico.cl/ia).** Speech becomes text with your pauses measured, a finger in the air writes, humming becomes notes and a flat photo gains depth. The models run on your device.
 - **[Chilean Web Index](https://devnico.cl/indice-web-chilena).** Speed, accessibility, security and email of 809 public institutions, with open data.
 
