@@ -1,16 +1,29 @@
-<a href="https://nicoholas.dev/indice-web-chilena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chile-oscuro.svg"><img align="right" width="24%" alt="Map of Chile drawn with its 342 mainland municipalities, each colored by its website score" src="assets/chile-claro.svg"></picture></a>
+<a href="https://devnico.cl"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/calle-oscuro-quieta.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/calle-claro-quieta.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/calle-oscuro.webp"><img width="100%" alt="A flower order seen in 3D: it comes in at night, the ticket prints, the florist makes the bouquet and a cyclist delivers it" src="assets/calle-claro.webp"></picture></a>
 
-I'm Nicoholas Lopetegui, a full-stack developer in Chile. I build web software end to end, from the interface to the server it runs on, and I stay to maintain it. By day I work on academic platforms at Universidad Bernardo O'Higgins; on the side I build systems for schools, municipalities and small businesses.
+I'm Nicoholas Lopetegui, a full-stack developer in Chile. I build web software end to end, from the interface to the server it runs on, and I stay to maintain it. By day I work on academic platforms at Universidad Bernardo O'Higgins, Moodle among them, and I teach in its diploma on generative AI.
 
-The map is Chile drawn with its 342 mainland municipalities, each one placed in its commune and colored by how well its website scores. I measured every one of them for the [Chilean Web Index](https://nicoholas.dev/indice-web-chilena), along with 465 more sites from ministries, hospitals, public services and universities.
+The street above is the home page of [devnico.cl](https://devnico.cl). As you scroll, one flower order goes from a tap on a phone to someone's door, which is the shortest way I found to explain what I do. Every model is drawn from code in the browser: no game engine and no downloaded meshes.
 
-What I've shipped:
+### Worth opening
 
-- [nicoholas.dev](https://nicoholas.dev), my site, with 33 tools that run in the browser and need no account: Chilean payroll and tax calculators, RUT validation, JSON, JWT, image tools. Source in [Portafolio](https://github.com/TeguiHD/Portafolio), with 864 Playwright tests.
-- [chile-calc](https://github.com/TeguiHD/chile-calc), the payroll and tax math behind those tools as a typed, zero-dependency npm package: RUT, net salary, income tax, honorarios and IVA.
-- The [Chilean Web Index](https://nicoholas.dev/indice-web-chilena): speed, accessibility, security, email and AI readiness of 809 public institutions, with open data.
-- [GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional), multi-tenant school management with attendance and reports for Chile's Ministry of Education.
+- **[Tools](https://devnico.cl/herramientas).** 53 of them, in Spanish, with no account: Chilean payroll and tax, RUT validation, PDFs, JSON, JWT, images. Most never send your file anywhere.
+- **[Games](https://devnico.cl/juegos).** 18, many of them Chilean: rayuela, dudo, taca-taca and kite fighting in 3D, against a bot or a friend with a link.
+- **[AI in the browser](https://devnico.cl/ia).** Speech becomes text with your pauses measured, a finger in the air writes, humming becomes notes and a flat photo gains depth. The models run on your device.
+- **[Chilean Web Index](https://devnico.cl/indice-web-chilena).** Speed, accessibility, security and email of 809 public institutions, with open data.
 
-Right now I'm rebuilding those tools so they feel like desktop apps.
+<a href="https://devnico.cl/indice-web-chilena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chile-oscuro.svg"><img align="right" width="20%" alt="Map of Chile drawn with its 342 mainland municipalities, each colored by its website score" src="assets/chile-claro.svg"></picture></a>
 
-Reach me at [contacto@nicoholas.dev](mailto:contacto@nicoholas.dev) or on [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/). ¿Prefieres español? Todo está también en [nicoholas.dev](https://nicoholas.dev).
+### The code
+
+- **[Portafolio](https://github.com/TeguiHD/Portafolio)** is all of the above plus the private panel behind it. Next.js, React, TypeScript and PostgreSQL, with more than 2,000 tests that run against the real pages.
+- **[chile-calc](https://github.com/TeguiHD/chile-calc)** is the payroll and tax math as a typed library with no dependencies, each figure with its legal source.
+- **[GestorInstitucional](https://github.com/TeguiHD/GestorInstitucional)** manages several schools at once: attendance, Ministry of Education reports, two-factor sign-in. NestJS and React.
+- **[FloresDyD](https://github.com/TeguiHD/FloresDyD)** is a [flower shop](https://floresdyd.cl) that takes orders and checks bank transfers. Laravel and Livewire.
+
+The map is Chile made of its 342 mainland municipalities, each one placed where it belongs and colored by how well its website scores.
+
+### Talk to me
+
+[contacto@devnico.cl](mailto:contacto@devnico.cl) or [LinkedIn](https://www.linkedin.com/in/nicoholas-lopetegui/). I take projects and job offers, in Spanish or English.
+
+<sub>¿Prefieres español? Todo está en [devnico.cl](https://devnico.cl).</sub>
